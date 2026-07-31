@@ -18,10 +18,9 @@ class InvalidReadmeFormatError(ValueError):
 
 def normalize_repo_url(url: str) -> str:
     """Normalize GitHub repository URL for duplicate matching."""
-    cleaned = url.strip().lower()
+    cleaned = url.strip().lower().rstrip("/")
     if cleaned.endswith(".git"):
         cleaned = cleaned[:-4]
-    cleaned = cleaned.rstrip("/")
     if cleaned.startswith("http://"):
         cleaned = "https://" + cleaned[7:]
     elif not cleaned.startswith("https://"):
