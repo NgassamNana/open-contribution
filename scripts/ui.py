@@ -1,6 +1,6 @@
 """Rich Terminal User Interface and interactive CLI flow for Open Contribution."""
 
-from typing import List, Optional
+from typing import List, Optional, Tuple
 from rich.console import Console
 from rich.panel import Panel
 from rich.table import Table
