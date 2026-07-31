@@ -14,6 +14,22 @@ Open Contribution is a curated directory that helps developers discover open sou
 
 ---
 
+## 🛠️ Quick Start — Interactive Submission
+
+Easily submit your open source project using our interactive CLI:
+
+```bash
+# 1. Install dependencies
+pip install -r requirements.txt
+
+# 2. Run the interactive submission tool
+python add_project.py
+```
+
+The CLI automatically validates your repository on GitHub, generates a quality report, and updates the directory table in `README.md`.
+
+---
+
 ## 🎯 Goals
 
 - Discover quality open source projects

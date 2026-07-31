@@ -46,9 +46,22 @@ Example:
 git checkout -b add-awesome-api
 ```
 
-### 4. Add your project to the table in `README.md`.
-### 5. Keep the projects sorted alphabetically.
-### 6. Commit your changes.
+### 4. Run the interactive submission CLI
+
+Install dependencies and run the automated project submission tool:
+
+```bash
+pip install -r requirements.txt
+python add_project.py
+```
+
+The CLI will:
+- Automatically validate your repository on GitHub.
+- Evaluate repository health and generate a quality report.
+- Guide you through entering tech stack, difficulty, and contribution types.
+- Update `README.md` automatically, preserving formatting and alphabetical order.
+
+### 5. Commit your changes.
 
 Example:
 
