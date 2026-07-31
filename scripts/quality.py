@@ -1,6 +1,6 @@
 """Quality analysis engine for repository health and compliance reporting."""
 
-from open_contribution.models import RepoValidationResult, QualityReport
+from scripts.models import RepoValidationResult, QualityReport
 
 
 def evaluate_repository_quality(validation: RepoValidationResult) -> QualityReport:

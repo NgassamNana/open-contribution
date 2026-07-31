@@ -5,8 +5,8 @@ Run `python add_project.py` to interactively add an open source project to the d
 """
 
 import sys
-from open_contribution.github import GitHubClient
-from open_contribution.ui import CLIInterface
+from scripts.github import GitHubClient
+from scripts.ui import CLIInterface
 
 
 def main() -> int:

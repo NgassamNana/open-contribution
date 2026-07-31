@@ -2,8 +2,8 @@
 
 import pytest
 from pathlib import Path
-from open_contribution.models import ProjectEntry
-from open_contribution.readme import (
+from scripts.models import ProjectEntry
+from scripts.readme import (
     insert_project_into_readme,
     parse_markdown_table_row,
     normalize_repo_url,

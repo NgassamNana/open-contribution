@@ -8,16 +8,16 @@ from rich.text import Text
 from rich.prompt import Prompt, Confirm
 from rich.style import Style
 
-from open_contribution.models import (
+from scripts.models import (
     DifficultyLevel,
     ContributionType,
     ProjectEntry,
     RepoValidationResult,
     QualityReport,
 )
-from open_contribution.github import GitHubClient
-from open_contribution.quality import evaluate_repository_quality
-from open_contribution.readme import insert_project_into_readme, DuplicateProjectError
+from scripts.github import GitHubClient
+from scripts.quality import evaluate_repository_quality
+from scripts.readme import insert_project_into_readme, DuplicateProjectError
 
 
 class CLIInterface:

@@ -1,8 +1,8 @@
 """Unit tests for GitHub URL parsing and validation client."""
 
 import pytest
-from open_contribution.github import parse_github_url, GitHubClient
-from open_contribution.models import RepoValidationResult
+from scripts.github import parse_github_url, GitHubClient
+from scripts.models import RepoValidationResult
 
 
 def test_parse_github_url_valid_formats():

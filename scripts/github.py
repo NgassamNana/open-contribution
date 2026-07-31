@@ -5,7 +5,7 @@ import re
 from typing import Optional, Tuple, Dict, Any, List
 import requests
 
-from open_contribution.models import RepoValidationResult
+from scripts.models import RepoValidationResult
 
 GITHUB_URL_REGEX = re.compile(
     r"^(?:https?://)?(?:www\.)?github\.com/([a-zA-Z0-9_.-]+)/([a-zA-Z0-9_.-]+?)(?:\.git)?(?:/.*)?$"

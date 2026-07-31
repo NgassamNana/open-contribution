@@ -1,7 +1,7 @@
 """Unit tests for repository quality analysis engine."""
 
-from open_contribution.models import RepoValidationResult
-from open_contribution.quality import evaluate_repository_quality
+from scripts.models import RepoValidationResult
+from scripts.quality import evaluate_repository_quality
 
 
 def test_evaluate_repository_quality_excellent():

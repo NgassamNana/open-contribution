@@ -3,7 +3,7 @@
 from pathlib import Path
 import re
 from typing import List, Tuple, Optional, Set
-from open_contribution.models import ProjectEntry
+from scripts.models import ProjectEntry
 
 
 class DuplicateProjectError(ValueError):
