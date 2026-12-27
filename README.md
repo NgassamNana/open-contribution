@@ -10,7 +10,7 @@ Open Contribution is a curated directory that helps developers discover open sou
 
 | Project | Description | Tech Stack | Difficulty | Contribution | Good First Issues | Repository |
 |---------|-------------|------------|------------|--------------|-------------------|------------|
-| _No projects yet — be the first to submit one!_ | | | | | | |
+| Prism | Check translated interfaces for clipped text and missing variables in JSON files. | JavaScript, Node.js, Playwright | 🟢 Beginner | 🧪 Testing, 🌍 Translation, 📖 Documentation | ✅ | https://github.com/ThamaraiselvanS2005/prism |
 
 ---
 
